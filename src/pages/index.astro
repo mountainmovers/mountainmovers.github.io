@@ -139,6 +139,7 @@ const timeline = (await getCollection("timeline")).sort((a, b) => a.data.order -
         <cite>{donate.attribution}</cite>
       </blockquote>
       <h2>{donate.heading}</h2>
+      {donate.body?.[0] && <p class="ed-donate-lede">{donate.body[0]}</p>}
       <DonorboxEmbed />
       <div class="ed-newsletter">
         <h3>{newsletter.heading}</h3>
@@ -517,6 +518,10 @@ const timeline = (await getCollection("timeline")).sort((a, b) => a.data.order -
 
   .ed-donate h2 {
     margin-bottom: var(--space-4);
+  }
+
+  .ed-donate-lede {
+    margin-block: calc(-1 * var(--space-2)) var(--space-4);
   }
 
   .ed-newsletter {
