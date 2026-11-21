@@ -1,6 +1,6 @@
 # Current state — mountainmovers.org redesign
 
-_Last updated: 2026-11-05 — **LIVE IN PRODUCTION** (Undivided Assessment on `feature/undivided-assessment`, awaiting Josh's review)_
+_Last updated: 2026-11-21 — **LIVE IN PRODUCTION**. Home page carries Wayne's 11/6 donation wording (programs paragraph, "The work continues. Help keep it going." heading, give-once-or-monthly line; Donorbox form unchanged). Undivided Assessment is on `master` and live._
 
 ## Next session — start here
 
@@ -32,7 +32,7 @@ _Last updated: 2026-11-05 — **LIVE IN PRODUCTION** (Undivided Assessment on `f
 | **Editorial design won review → promoted to THE design** (homepage + shared .kicker/.page-hero language on all pages; /variants/ removed) | ✅ iteration 3 |
 | Wayne Hamit portrait (LinkedIn headshot) on Founder page + homepage feature | ✅ iteration 3 |
 | SGI port (frozen contract, ADR 0004) | ✅ build-verified; needs Playwright + live cross-check |
-| Undivided Assessment at /undivided-assessment/ (ADR 0006): 25 statements, Heart/Soul/Mind/Strength/Neighbor scores 0–20, `ua.*` keys + `ua.history` before/after on retake, SGI-identical fail-open gate and FormSubmit relay; linked from header, SGI page, homepage callout, 404 | ✅ on `feature/undivided-assessment`; not on `master` until Josh merges |
+| Undivided Assessment at /undivided-assessment/ (ADR 0006): 25 statements, Heart/Soul/Mind/Strength/Neighbor scores 0–20, `ua.*` keys + `ua.history` before/after on retake, SGI-identical fail-open gate and FormSubmit relay; linked from header, SGI page, homepage callout, 404 | ✅ live on `master` (merged 2026-11-05) |
 | Podcast infra (index, episode pages, itunes RSS) | ✅ feed empty by design (all episodes draft) |
 | Content collections + zod schemas | ✅ |
 | Playwright tests (a11y/sgi/rss/seo/drafts) | ✅ |
