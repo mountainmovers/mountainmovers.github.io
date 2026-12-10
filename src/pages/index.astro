@@ -127,6 +127,14 @@ const timeline = (await getCollection("timeline")).sort((a, b) => a.data.order -
           </p>
         )
       }
+      {
+        undivided && (
+          <p class="ed-sgi-companion">
+            {undivided.data.crosslinks.press.text}{" "}
+            <a href={undivided.data.crosslinks.press.url}>{undivided.data.crosslinks.press.link_label} &rarr;</a>
+          </p>
+        )
+      }
     </div>
   </section>
 

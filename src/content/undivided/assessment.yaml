@@ -279,10 +279,10 @@ closing:
   book:
     text: >-
       Undivided: What Science Is Discovering About the Whole Person God Made, by
-      C.W. Hamit, founder of Mountain Movers International, is available February
-      2, 2027.
-    link_label: Meet the author
-    url: /founder/
+      C.W. Hamit, founder of Mountain Movers International, has its early release
+      on December 15, 2026, from Mountain Movers Press.
+    link_label: Get first access at Mountain Movers Press
+    url: https://www.mountainmoverspress.com/?utm_source=mountainmovers.org&utm_medium=referral&utm_campaign=undivided-launch&utm_content=assessment#signup
   sgi:
     text: >-
       The Undivided Assessment sits right next to the Mountain Movers Spiritual
@@ -316,4 +316,9 @@ crosslinks:
       And from the book Undivided by C.W. Hamit: the Undivided Assessment, 25
       statements on heart, soul, mind, strength and neighbor.
     link_label: Take the Undivided Assessment
+  press:
+    text: >-
+      New from C.W. Hamit: Undivided. Early release December 15, 2026.
+    link_label: Get first access at Mountain Movers Press
+    url: https://www.mountainmoverspress.com/?utm_source=mountainmovers.org&utm_medium=referral&utm_campaign=undivided-launch&utm_content=home#signup
   nav_label: Undivided

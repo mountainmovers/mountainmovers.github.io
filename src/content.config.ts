@@ -131,6 +131,7 @@ const undivided = defineCollection({
       crosslinks: z.object({
         sgi_page: undividedCopy,
         home: undividedCopy.omit({ heading: true }),
+        press: z.object({ text: z.string(), link_label: z.string(), url: z.string().url() }),
         nav_label: z.string(),
       }),
     })
